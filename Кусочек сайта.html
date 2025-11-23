@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Рецепт Омлета</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #FFFDE7, #FFEB3B);
+            color: #5D4037;
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 2px solid #FFD54F;
+        }
+        
+        h1 {
+            color: #F57F17;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            border-bottom: 3px dashed #FFD54F;
+            padding-bottom: 15px;
+        }
+        
+        h2 {
+            color: #F9A825;
+            text-align: center;
+            background-color: #FFF9C4;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 30px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        }
+        
+        .dish-image {
+            display: block;
+            margin: 20px auto;
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            border: 4px solid #FFD54F;
+            transition: transform 0.3s ease;
+        }
+        
+        .dish-image:hover {
+            transform: scale(1.02);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #FFF9C4;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background-color: #FFD54F;
+            color: #5D4037;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #FFECB3;
+        }
+        
+        tr:hover {
+            background-color: #FFECB3;
+        }
+        
+        ol {
+            background-color: #FFF9C4;
+            padding: 20px 20px 20px 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        li {
+            margin-bottom: 12px;
+            padding: 8px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        
+        li:hover {
+            transform: translateX(5px);
+            background-color: #FFFDE7;
+        }
+        
+        .external-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: linear-gradient(to right, #FFD54F, #FFC107);
+            color: #5D4037;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border: none;
+            font-size: 1.1em;
+        }
+        
+        .external-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            background: linear-gradient(to right, #FFC107, #FFA000);
+        }
+        
+        .link-container {
+            text-align: center;
+        }
+        
+        .time-info {
+            background-color: #FFF9C4;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 15px 0;
+            font-style: italic;
+            border-left: 4px solid #FFD54F;
+        }
+        
+        .decoration {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 1.5em;
+            color: #FFD54F;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍳 Рецепт Омлета</h1>
+        
+        <div class="time-info">
+            ⏱ Время приготовления: 10 минут | 🍽 Порций: 1-2
+        </div>
+        
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjT9wjrZRB9NwnHqxfucdHUk90Cq1aWLEDqQ&s" alt="Вкусный омлет" class="dish-image">
+        
+        <h2>📋 Ингредиенты</h2>
+        <table>
+            <tr>
+                <th>Продукт</th>
+                <th>Количество</th>
+            </tr>
+            <tr>
+                <td>🥚 Яйца</td>
+                <td>3 шт</td>
+            </tr>
+            <tr>
+                <td>🥛 Молоко</td>
+                <td>50 мл</td>
+            </tr>
+            <tr>
+                <td>🧂 Соль</td>
+                <td>по вкусу</td>
+            </tr>
+            <tr>
+                <td>🧈 Сливочное масло</td>
+                <td>1 ст. ложка</td>
+            </tr>
+            <tr>
+                <td>🌿 Зелень (укроп, петрушка)</td>
+                <td>по вкусу</td>
+            </tr>
+        </table>
+        
+        <h2>👨‍🍳 Приготовление</h2>
+        <ol>
+            <li>Разбейте яйца в миску, добавьте молоко и соль.</li>
+            <li>Тщательно взбейте смесь венчиком до однородной консистенции.</li>
+            <li>На сковороде растопите сливочное масло на среднем огне.</li>
+            <li>Вылейте яичную смесь на разогретую сковороду.</li>
+            <li>Жарьте 5-7 минут под крышкой на небольшом огне.</li>
+            <li>Перед подачей посыпьте мелко нарезанной зеленью.</li>
+        </ol>
+        
+        <div class="decoration">✂ ✂ ✂</div>
+        
+        <div class="link-container">
+            <a href="https://www.russianfood.com" class="external-link">📚 Другие рецепты</a>
+        </div>
+    </div>
+</body>
+</html>
